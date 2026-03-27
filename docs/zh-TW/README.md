@@ -29,6 +29,8 @@
 
 本儲存庫僅包含原始程式碼。指南會解釋所有內容。
 
+- 📘 專案技術分析（繁中）：[如何規範與擴展 Claude Code 能力](./claude-code-capability-governance-and-scaling.md)
+
 <table>
 <tr>
 <td width="50%">
